@@ -1,0 +1,57 @@
+:root {
+  --paper: #f6f3ea; --ink: #1c1b18; --muted: #5d5a52; --rule: #d9d3c3; --faint: #ebe6d8;
+  --best: #b3361b; --hold: #3d4f63; --oos: #e9e1cd;
+  --serif: 'Source Serif 4 Variable', Georgia, serif; --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font: 18px/1.55 var(--serif); }
+main { max-width: 780px; margin: 0 auto; padding: 40px 22px 80px; }
+.kicker { font: 700 13px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--best); margin: 0 0 14px; }
+h1 { font-size: 38px; line-height: 1.12; font-weight: 650; margin: 0 0 16px; letter-spacing: -.01em; }
+h2 { font-size: 23px; font-weight: 650; margin: 0 0 12px; display: flex; gap: 12px; align-items: baseline; }
+.num { font: 700 14px/1 var(--mono); border: 1.5px solid var(--ink); padding: 4px 7px; }
+.lede { font-size: 19px; }
+.disclaimer { border-left: 4px solid var(--best); background: #fff8ec; padding: 10px 14px; font-size: 16px; }
+section, footer { border-top: 1px solid var(--rule); padding-top: 26px; margin-top: 30px; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: end; margin: 6px 0 14px; font-size: 15px; }
+.controls label { display: flex; flex-direction: column; gap: 4px; color: var(--muted); }
+.controls label.wide { flex: 1 1 260px; }
+input, select, button { font: 15px var(--mono); color: var(--ink); background: #fffdf7; border: 1.5px solid var(--ink); padding: 6px 8px; border-radius: 0; }
+input[type=number] { width: 110px; }
+input[type=range] { padding: 0; border: 0; background: none; accent-color: var(--best); }
+button { cursor: pointer; background: var(--ink); color: var(--paper); padding: 8px 14px; }
+button:hover:not(:disabled) { background: var(--best); border-color: var(--best); }
+button:disabled { opacity: .7; cursor: progress; }
+:focus-visible { outline: 3px solid var(--best); outline-offset: 2px; }
+.note { color: var(--muted); font-size: 16px; }
+.note b { color: var(--ink); font-family: var(--mono); }
+figure { margin: 16px 0; }
+figcaption { font-size: 15px; color: var(--muted); margin-top: 6px; }
+.key { font-family: var(--mono); font-size: 13px; }
+.key.best { color: var(--best); } .key.hold { color: var(--hold); }
+.chart { width: 100%; height: auto; background: #fffdf7; border: 1px solid var(--rule); }
+.chart .grid { stroke: var(--faint); } .chart .axis { stroke: #a8a190; }
+.chart .tick { font: 11px var(--mono); fill: var(--muted); }
+.chart .axis-name { font: 12px var(--mono); fill: var(--muted); }
+.chart .band-label { font: 11px var(--mono); fill: var(--muted); }
+.chart .oos-band { fill: var(--oos); opacity: .55; }
+.chart .line { fill: none; stroke-width: 1.6; }
+.chart .line.best { stroke: var(--best); stroke-width: 2; }
+.chart .line.hold { stroke: var(--hold); stroke-dasharray: 5 4; }
+.chart .diag { stroke: var(--hold); stroke-dasharray: 4 4; }
+.chart .dot { fill: var(--hold); opacity: .45; }
+.chart .dot.best { fill: var(--best); opacity: 1; stroke: var(--paper); stroke-width: 2; }
+.ledger { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+.ledger th, .ledger td { border-bottom: 1px solid var(--rule); padding: 7px 8px; text-align: left; vertical-align: top; }
+.ledger thead th { font: 700 12px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.ledger tbody th { font-weight: 400; }
+.ledger td { font-family: var(--mono); white-space: pre; width: 190px; }
+.ledger td.drop { color: var(--best); font-weight: 700; }
+.disclosure { font-size: 15px; border: 1px solid var(--rule); background: #fffdf7; padding: 10px 14px; }
+.disclosure summary { cursor: pointer; font-weight: 650; }
+code { font: 13px var(--mono); background: var(--faint); padding: 2px 4px; word-break: break-word; }
+.verdict { font-size: 19px; font-weight: 600; border-left: 4px solid var(--ink); padding-left: 12px; }
+footer ul { font-size: 15px; color: var(--muted); padding-left: 20px; }
+footer h2 { font-size: 20px; }
+@media (max-width: 600px) { h1 { font-size: 29px; } .ledger td { width: auto; } }
