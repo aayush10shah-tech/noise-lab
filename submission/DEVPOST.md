@@ -56,6 +56,17 @@ It is an educational demonstration, not investment advice. Nothing in it recomme
 - A walk-forward mode.
 - A classroom worksheet.
 
+## Baselines, data, models and tools (cited)
+
+- **Baselines:** buy-and-hold of the same market for every strategy result, and a 50% coin flip for the ML model's accuracy.
+- **Data:** synthetic only, generated in the browser from a seed. No real prices and no personal financial data.
+- **Models and methods:**
+  - Bailey, D. H. & López de Prado, M. (2012). The Sharpe ratio efficient frontier. *Journal of Risk*, 15(2). Source of the Probabilistic Sharpe Ratio.
+  - Bailey, D. H. & López de Prado, M. (2014). The deflated Sharpe ratio: correcting for selection bias, backtest overfitting and non-normality. *Journal of Portfolio Management*, 40(5). Source of the Deflated Sharpe Ratio.
+  - Abramowitz & Stegun 7.1.26 for the normal CDF, Acklam's algorithm for its inverse, and the mulberry32 PRNG.
+  - Logistic regression, implemented from scratch.
+- **Tools:** Vite, React, TypeScript, Vitest, GitHub Pages, Playwright (screenshots), ffmpeg and Kokoro TTS (demo video), and Claude Code (see the AI statement).
+
 ## AI statement
 
 This project was made by Aayush Shah with the assistance of Claude Code. Claude was used to propose the idea, write the code and test features, and draft the write-up, slides and demo video. The app itself calls no AI service. Its machine-learning part is the small logistic regression above, trained in the browser. The demo narration is synthesized locally with Kokoro TTS. The build config and LICENSE were reused from an earlier project of mine. All app code was written for this hackathon in December 2026.
