@@ -15,7 +15,7 @@ export interface Series { values: number[]; className: string; label: string }
 
 /** Growth of $1 on a log scale, with the out-of-sample stretch shaded. */
 export function EquityChart({ series, split, total, years, label }: { series: Series[]; split: number; total: number; years: number; label: string }) {
-  const H = 260, L = 48, R = 12, T = 12, B = 30;
+  const H = 280, L = 48, R = 24, T = 32, B = 30;
   const all = series.flatMap((s) => s.values);
   const lo = Math.log(Math.min(...all) * 0.95), hi = Math.log(Math.max(...all) * 1.05);
   const x = (i: number) => L + (i / total) * (W - L - R);
@@ -31,8 +31,8 @@ export function EquityChart({ series, split, total, years, label }: { series: Se
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label} className="chart">
       <rect x={x(split)} y={T} width={x(total) - x(split)} height={H - T - B} className="oos-band" />
-      <text x={x(split) + 6} y={T + 14} className="band-label">out of sample: the strategy never saw this</text>
-      <text x={x(split) - 6} y={T + 14} className="band-label" textAnchor="end">in sample: where it was chosen</text>
+      <text x={x(split) + 6} y={T - 10} className="band-label">out of sample: never seen →</text>
+      <text x={x(split) - 6} y={T - 10} className="band-label" textAnchor="end">← in sample: where the rule was chosen</text>
       {yt.map((v) => (
         <g key={v}>
           <line x1={L} x2={W - R} y1={y(v)} y2={y(v)} className={v === 1 ? 'axis' : 'grid'} />

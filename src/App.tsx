@@ -116,8 +116,8 @@ export default function App() {
             split={e.split} total={n} years={p.years}
             label={`Growth of one dollar. Best rule in-sample Sharpe ${e.best.isSharpe.toFixed(2)}, out-of-sample ${e.best.oosSharpe.toFixed(2)}.`} />
           <figcaption>
-            <b>Fig. 1.</b> Growth of $1 (log scale). <span className="key best">━ the winning rule</span>: {describe(e.best.strategy)}.{' '}
-            <span className="key hold">┅ buy and hold</span> the same market.
+            <b>Fig. 1.</b> Growth of $1 (log scale). <span className="swatch best" /> <span className="key best">the winning rule</span>: {describe(e.best.strategy)}.{' '}
+            <span className="swatch hold" /> <span className="key hold">buy and hold</span> the same market.
           </figcaption>
         </figure>
         <table className="ledger">

@@ -55,3 +55,5 @@ code { font: 13px var(--mono); background: var(--faint); padding: 2px 4px; word-
 footer ul { font-size: 15px; color: var(--muted); padding-left: 20px; }
 footer h2 { font-size: 20px; }
 @media (max-width: 600px) { h1 { font-size: 29px; } .ledger td { width: auto; } }
+.swatch { display: inline-block; width: 22px; vertical-align: middle; border-top: 3px solid var(--best); }
+.swatch.hold { border-top: 2px dashed var(--hold); }

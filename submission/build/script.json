@@ -1,0 +1,12 @@
+[
+ {"scene": "intro", "pre": 0.4, "lines": [["Online, someone always has a trading rule that returned three hundred percent in a backtest.", 0.3], ["Noise Lab shows how a result like that can be pure luck. It's an education tool, not investment advice, and every price in it is synthetic.", 0.5]]},
+ {"scene": "market", "pre": 0.1, "lines": [["First, it builds a fake market from a seed. Each day's move is random, so yesterday tells you nothing about tomorrow.", 0.3], ["The only real edge is the drift, and simply holding captures it.", 0.5]]},
+ {"scene": "search", "pre": 0.1, "lines": [["Then it tries up to two hundred fifty-eight trading rules, like moving-average crossovers, momentum and mean reversion, on the first six years, and keeps the best one.", 0.5]]},
+ {"scene": "fig1", "pre": 0.1, "lines": [["Here the winner is a ten fifty day crossover. In sample, its Sharpe ratio is one point three nine.", 0.25], ["On the four years it never saw, it falls to minus zero point eight eight, while just holding stays positive.", 0.5]]},
+ {"scene": "ledger", "pre": 0.1, "lines": [["The usual confidence test, the Probabilistic Sharpe Ratio, says over ninety-nine point nine percent.", 0.25], ["But the Deflated Sharpe Ratio counts all two hundred tries, and drops to sixty-two percent. Not convincing.", 0.5]]},
+ {"scene": "scatter", "pre": 0.1, "lines": [["Each dot is one rule. If the past predicted the future, the dots would hug the diagonal. On noise, they don't.", 0.5]]},
+ {"scene": "ml", "pre": 0.1, "lines": [["A machine learning model does the same thing. A logistic regression trained on the last twenty days calls the direction right fifty-five percent of the time in sample, and forty-eight percent after. No better than a coin flip.", 0.5]]},
+ {"scene": "mc", "pre": 0.1, "lines": [["Repeat it on a hundred new markets. The winner averages a Sharpe of point eight eight in sample, and point zero five after. Not one passes the deflated test.", 0.5]]},
+ {"scene": "claim", "pre": 0.1, "lines": [["Finally, check a claim you saw online. A Sharpe of two point five over three years, after three hundred tries, is close to the one point seven that luck alone hands you.", 0.5]]},
+ {"scene": "outro", "pre": 0.1, "lines": [["Every result is reproducible from the link, and every backtest lists its period, benchmark and costs.", 0.3], ["Noise Lab, by Aayush Shah, built with Claude Code. Check for luck before you trust a backtest.", 1.0]]}
+]
